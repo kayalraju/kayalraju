@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Raju Kayal
+#  Hi, I'm Raju Kayal
 
-### 🚀 Technical Manager | MERN Stack Developer | Backend Engineer | Trainer
+###  Technical Manager | MERN Stack Developer | Backend Engineer | Trainer
 
 I'm a **Technical Manager and Full Stack Development Trainer** with a strong focus on building practical, industry-oriented applications and mentoring aspiring developers.
 
@@ -220,11 +220,11 @@ I believe the best way to learn software development is through **hands-on proje
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kayalraju&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kayalraju&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
@@ -232,7 +232,7 @@ I believe the best way to learn software development is through **hands-on proje
 ## 📈 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kayalraju&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
